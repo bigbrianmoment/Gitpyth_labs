@@ -61,8 +61,6 @@ OpenAPI схема: http://127.0.0.1:8000/openapi.json
 
 ## Приклади запитів
 
-У Windows PowerShell використовуйте `curl.exe`, а не `curl`. Лапки в JSON зручніше
-передавати через Swagger UI.
 
 ```bash
 curl -i "http://127.0.0.1:8000/ping"
