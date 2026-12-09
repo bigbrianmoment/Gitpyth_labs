@@ -12,10 +12,6 @@
 python -m pip install -r requirements.txt
 ```
 
-Якщо залежності ЛР4 ще не додано, встановіть `requests`, `pytest`, `ruff` і
-додайте їх точні встановлені версії до спільного `requirements.txt`, зберігаючи
-попередні залежності. Справжні ключі не зберігайте в репозиторії.
-
 Локальний режим (без мережі):
 
 ```powershell
@@ -25,7 +21,7 @@ python -m labs.lab04.main --cve CVE-2099-10001 --input labs/lab04/data/nvd_sampl
 Очікується `score: 9.8`, `observed: "NONE"`, `decision: "review"`.
 CVE-2099-10001 є синтетичним ідентифікатором, його не шукають у NVD.
 
-Мережевий режим — один ручний запит після ознайомлення з правилами
+Мережевий режим
 [NVD API](https://nvd.nist.gov/developers/start-here):
 
 ```powershell
@@ -56,10 +52,6 @@ Remove-Item Env:NVD_API_KEY -ErrorAction SilentlyContinue
 ```powershell
 python -m pytest labs/lab04/tests/test_api_client.py -k "headers or expected_request" -v
 ```
-
-Якщо в майбутньому використовуватиметься файл `.env`, його слід додати до
-`.gitignore` та окремо налаштувати завантаження змінних. Справжній ключ
-не слід виводити в консоль чи зберігати в Git.
 
 ## Формат звіту
 
